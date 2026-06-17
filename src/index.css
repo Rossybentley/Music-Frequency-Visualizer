@@ -1,0 +1,37 @@
+body {
+  background: #020617;
+  color: white;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.selected-song {
+  margin: 0 0 1rem;
+  opacity: 0.85;
+}
+
+/* Upload styles */
+.upload-container {
+  margin-bottom: 2rem;
+}
+
+.upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.upload-btn:hover {
+  transform: translateY(-2px);
+}
