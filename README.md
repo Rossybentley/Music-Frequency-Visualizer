@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# Music-Frequency-Visualizer
+A Spotify-inspired music visualizer built with React and TypeScript. It transforms audio into real-time animations using the Web Audio API, featuring frequency bars, waveforms, and circular spectrums. Users can upload local songs or discover music online while enjoying immersive visual effects.
+>>>>>>> cec4b3c790caa28e77179ff861563046fa448402
